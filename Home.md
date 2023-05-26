@@ -2059,7 +2059,7 @@ of the `Producer` trait.
 
 The `Producer` implementation is passed to `EventStorage.impl` when it is created.
 
-##### Exercies XX
+##### Exercies 11
 
 Your task is to use `Producer#sendMessage` in `EventStorage.impl#sendEvent` to send events to Kafka. Open `modules/server/src/main/scala/scaladays/kafka/EventStorage.scala`. 
 
@@ -2083,7 +2083,7 @@ git reset --hard commit-15
 
 in a terminal.
 
-##### Exercise 11
+##### Exercise 12
 
 Open `modules/server/src/main/scala/scaladays/server/TTTServer.scala`
 and find the `login` method in the implementation. Use the `login`
