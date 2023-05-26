@@ -2116,6 +2116,17 @@ fetch('http://localhost:28082/login', {
 You should get a succesful json object with a uuid formatted string
 `id` field in the developer console logs.
 
+Once you are finished, save your work and move to the next step with
+
+```
+git reset --hard commit-16
+```
+
+in a terminal.
+
+
+#### Monitoring in the magic ui
+
 You can also See the event in kafka-magic:
 
 ### Monitoring Kafka
@@ -2140,19 +2151,6 @@ To view topics after registering:
 1. Click `> Topics`.
 1. Click the topic you want (`ttt.game.topic|ttt.input.topic|ttt.player.topic`)
 1. Click `Run Search`. The messages will appear as json under `Results`. Click the arrow to expand them.
-
-Once you are finished, save your work and move to the next step with
-
-```
-git reset --hard commit-16
-```
-
-in a terminal.
-
-
-##### TODO - Monitoring into the magic ui
-
-TBD
 
 ##### TODO - We have to evolve the model to incorporate the PlayerId
 
