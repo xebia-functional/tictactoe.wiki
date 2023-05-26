@@ -2083,12 +2083,63 @@ git reset --hard commit-15
 
 in a terminal.
 
+#### Connect the response of the endpoint to the producing event
+
 ##### Exercise 12
 
 Open `modules/server/src/main/scala/scaladays/server/TTTServer.scala`
 and find the `login` method in the implementation. Use the `login`
 method from `EventStorage` in the for comprehension to send the
 `Nickname` to Kafka.
+
+You can verify that you have completed the task correctly by running:
+
+```scala
+dockerComposeUp
+```
+
+in the sbt console, opening your browser, opening the developer
+console in the browser, and entering:
+
+```javascript
+fetch('http://localhost:28082/login', {
+  method: 'PATCH',
+  body: JSON.stringify("testName"),
+  headers: {
+    'Content-type': 'application/json; charset=UTF-8'
+  }
+})
+.then(res => res.json())
+.then(console.log)
+```
+
+You should get a succesful json object with a uuid formatted string
+`id` field in the developer console logs.
+
+You can also See the event in kafka-magic:
+
+### Monitoring Kafka
+
+To monitor kafka, kafka-magic has been added to the docker-compose. You can use it to view topics and messages on the kafka brokers.  After starting the app, to run it:
+
+1. Open [Kafka Magic](http://localhost:29080/cluster).
+1. Click Register New.
+1. Enter `Scaladays Workshop` in the `Cluster Name` input.
+1. Enter `kakfa-1:9092,kafka-2:9092,kafka-1:9092` in the `Bootstrap Servers` input.
+1. Click `Schema Registry`.
+1. Enter `http://schema-registry:8081` in the `Schema Registry URL` input.
+1. Toggle `Auto-register schemas` to true.
+1. Click `Verify`. An alert will show success. Close it.
+1. Click Register Connection. Your cluster is registered.
+
+To view topics after registering:
+
+1. Open [Kafka Magic](http://localhost:29080/cluster).
+1. Click on `Scaladays Workshop`.
+1. Under the `Cluster Explorer`, click  `> Scaladays Workshop`.
+1. Click `> Topics`.
+1. Click the topic you want (`ttt.game.topic|ttt.input.topic|ttt.player.topic`)
+1. Click `Run Search`. The messages will appear as json under `Results`. Click the arrow to expand them.
 
 Once you are finished, save your work and move to the next step with
 
@@ -2098,9 +2149,6 @@ git reset --hard commit-16
 
 in a terminal.
 
-##### TODO - We connect the response of the endpoint to the producing event
-
-TBD
 
 ##### TODO - Monitoring into the magic ui
 
