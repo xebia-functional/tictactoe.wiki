@@ -4,7 +4,7 @@
 
 #### Project Structure
 
-[![SBT Structure](https://docs.google.com/drawings/d/e/2PACX-1vThXK0xbvfjNxp0enDGjbboUOexRm33sE3w0O9aT0FkbuN_MRE1U_FqlKp8DpyGsovEy6hsvLyh5bf8/pub?w=871&h=392)
+![SBT Structure](https://docs.google.com/drawings/d/e/2PACX-1vThXK0xbvfjNxp0enDGjbboUOexRm33sE3w0O9aT0FkbuN_MRE1U_FqlKp8DpyGsovEy6hsvLyh5bf8/pub?w=871&h=392)
 
 * The "scaladays-workshop-2023" project depends on the "server" and "tttClient" projects.
 * The "server" project depends on the "commonJVM" project.
