@@ -872,7 +872,7 @@ domain datatypes in Scala 3. What data types will you need? Will they
 have fields? If so, what should they be named? Are there any
 relationships between them?
 
-##### Exercise 5
+##### Exercise 4
 
 Since your task today is to produce a full stack Tic Tac Toe game using Scala and Scala.js, you need to use your only subproject that is built for *both* Scala and Scala.js to build your shared domain model of Tic Tac Toe. This is the `common` project, and its code is in `./modules/common/shared/src/main/scala/scaladays/models/`.
 
@@ -1083,7 +1083,7 @@ def makeUseBar(f: Foo): UseBar = UseBar(f) // won't compile!
 ```
 .
 
-##### Exercise 6
+##### Exercise 5
 
 In the game model above, we have two new types: `GameId` and
 `PlayerId`. To avoid possible pitfalls, you'll use `FUUID`s instead of
@@ -1780,7 +1780,7 @@ Your task in this exercise is to define a healthcheck endpoint at GET
 in the file. When you are done defining the route, delete the example
 `/hello` route.
 
-You can test if your service is correct by runnig
+You can test if your service is correct by running
 
 ```scala
 dockerComposeUp
@@ -1816,7 +1816,7 @@ already have a service in `HealthCheck` that you can use to check if
 your server is listening for web traffic. According to convention you
 now need to create a set of routes under a `WebServer` object.
 
-##### Exercise ??
+##### Exercise 8
 
 This is also the first time you will be building an endpoint that
 accepts data from the client and sends data back to the client. As
@@ -1922,7 +1922,7 @@ You should get a succesful json object with a uuid formatted string
 Congratulations! You have just completed your first fully encoded
 http4s endpoint.
 
-##### Exercise X
+##### Exercise 9
 
 A key element in every event-driven architecture is the message broker 
 or message system. In this workshop, we are going to use Kafka. 
@@ -1957,7 +1957,7 @@ method passing the `inputTopic` (it's a field inside of the `KafkaConfiguration`
 Opening the file `modules/server/src/main/scala/scaladays/Server.scala` to verify 
 that `bootTopics` is called when the server starts.
 
-##### Exercise X
+##### Exercise 10
 
 As you have seen, we create topics without specifying the data types. 
 Events are *serialized* when they are written to a topic and *deserialized* 
@@ -2083,7 +2083,7 @@ git reset --hard commit-15
 
 in a terminal.
 
-##### Exercise XX
+##### Exercise 11
 
 Open `modules/server/src/main/scala/scaladays/server/TTTServer.scala`
 and find the `login` method in the implementation. Use the `login`
