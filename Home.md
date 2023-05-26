@@ -2033,9 +2033,70 @@ Open it, and, using the `StartGame` as the base, implement the rest of the `Even
 Once finised, take a look to the `Event` type itself, defined as a semigroup combination of the other
 subtypes. For that, we have used the `|+|` operator.
 
-##### TODO - Create a producer to submit msg to the input topic
+##### Create a producer to submit msg to the input topic
 
-TBD
+Now that you have serialization/deserialization (serde) completed, and
+the topics created, you can start communicating with the Kafka
+brokers.
+
+To do that, we're going to use the
+[kafka-streams-scala](https://github.com/lightbend/kafka-streams-scala)
+library, and the [fs2-kafka](https://github.com/fd4s/fs2-kafka)
+library.
+
+Open `modules/server/src/main/scala/scaladays/kafka/Producer.scala`.
+
+To send events to Kakfa, you will use the `Producer`
+created in this file. A kafka producer encodes events using an avro
+serializable `key` and an avro serializable `value` to send the event
+key-value pair to the kafka cluster identified by the bootstrap
+servers in `brokerAddress` on the Kafka `topic`, identifying itself
+using a `clientId`.
+
+The mapped `KafkaProducer` resource produces an anonymous function
+from `K` to `V`, which is assigend as the `sendMessage` implementation
+of the `Producer` trait.
+
+The `Producer` implementation is passed to `EventStorage.impl` when it is created.
+
+##### Exercies XX
+
+Your task is to use `Producer#sendMessage` in `EventStorage.impl#sendEvent` to send events to Kafka. Open `modules/server/src/main/scala/scaladays/kafka/EventStorage.scala`. 
+
+You should see an algebra interface with a `login(Nickname):
+F[EventId]` method. If you look at the implementation `impl`, you will
+notice that all the public methods delegate to an unimplemented private `sendEvent` method.
+
+Recall that before an event can be sent to Kafka using `Producer`, the
+event must have both a key and a value. There is a private method
+`toEvent` that can convert the event models into an `EventId` and
+`TTTEvent` key-value pair in an effect `F[_]`. Use `toEvent` to
+produce the `EventId` and `TTTEvent` values and send them to Kafka,
+using `producer.sendMessage`, and return the `EventId` value in the
+effect `F[_]`.
+
+Once you have your solution, save your work and move to the next step with:
+
+```
+git reset --hard commit-15
+```
+
+in a terminal.
+
+##### Exercise XX
+
+Open `modules/server/src/main/scala/scaladays/server/TTTServer.scala`
+and find the `login` method in the implementation. Use the `login`
+method from `EventStorage` in the for comprehension to send the
+`Nickname` to Kafka.
+
+Once you are finished, save your work and move to the next step with
+
+```
+git reset --hard commit-16
+```
+
+in a terminal.
 
 ##### TODO - We connect the response of the endpoint to the producing event
 
