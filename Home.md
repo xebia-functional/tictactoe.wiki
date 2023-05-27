@@ -14,7 +14,7 @@ This workshop will guide you in building a 2-player real-time strategy game enti
 - Tagless Final
 - http4s with websockets
 
-## Prerequisites
+# Prerequisites
 
 To participate in this workshop, you will need:
 
@@ -27,33 +27,39 @@ To participate in this workshop, you will need:
 7. Java 11+ (likely installed with [SDKMAN!](https://sdkman.io/)).
 8. [Intellij IDEA with the Scala plugin](https://docs.scala-lang.org/getting-started/intellij-track/getting-started-with-scala-in-intellij.html), [VSCode with metals](https://scalameta.org/metals/docs/editors/vscode/), or any other [metals-compatible editor](https://scalameta.org/metals/docs/).
 
-## How to Launch Docker Desktop 
+# How to Launch Docker Desktop 
 
-### For macOS Users
+## For macOS Users
 
 1. Open the Finder.
 2. Navigate to the "Applications" folder.
 3. Double-click on "Docker.app" to start Docker Desktop.
 
-   - *Note:* A whale 🐳 icon in the top status bar signifies Docker Desktop is running and can be accessed from a terminal.
+> | ℹ️ **Note** |
+> | :-- |
+> |A whale 🐳 icon in the top status bar signifies Docker Desktop is running and can be accessed from a terminal.|
 
-### For Windows Users
+## For Windows Users
 
 1. Click on the Windows start menu.
 2. Begin typing "Docker Desktop".
 3. When Docker Desktop appears in the search results, click on it to launch.
 
-   - *Note:* A Docker icon in the Windows system tray signifies Docker Desktop is running and can be accessed from a terminal.
+> | ℹ️ **Note** |
+> | :-- |
+> |A Docker icon in the Windows system tray signifies Docker Desktop is running and can be accessed from a terminal.|
 
-### For Linux Users (Using Ubuntu as an Example)
+## For Linux Users (Using Ubuntu as an Example)
 
 1. Click on the Ubuntu 'Show Applications' button located at the bottom of the sidebar, or press "Super+A".
 2. Begin typing "Docker Desktop".
 3. When Docker Desktop appears in the search results, click on it to launch.
 
-   - *Note:* A Docker icon in the status bar signifies Docker Desktop is running and can be accessed from a terminal.
+> | ℹ️ **Note** |
+> | :-- |
+> |A Docker icon in the status bar signifies Docker Desktop is running and can be accessed from a terminal.|
 
-## How to Run the Project
+# How to Run the Project
 
 To run the project, follow the steps below:
 
