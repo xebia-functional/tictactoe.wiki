@@ -65,10 +65,22 @@ To participate in this workshop, you will need:
 
 To run the project, follow the steps below:
 
+1. Make sure the Docker daemon is up and running
+
+2. Check out the `workshop-3` branch. You can use the following command to clone and use the branch directly:
+
+```bash
+git clone -b workshop-3 git@github.com:xebia-functional/tictactoe.git
+```
+
+3. Enter in the project folder and run `dockerComposeUp` in a SBT session:
+
 ```bash
 # Launch sbt
 sbt
 
-# Inside the sbt shell, enter the following command. This will incrementally compile the project and execute the `dockerComposeUp` task whenever a source file changes.
-~scaladays-workshop-2023/dockerComposeUp
+# Start the instances
+dockerComposeUp
 ```
+
+4. Once everything is up, visit the client site in: [http://localhost:23000/](http://localhost:23000/)
