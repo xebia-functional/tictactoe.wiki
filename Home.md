@@ -1,5 +1,7 @@
 # ScalaDays 2023 - TicTacToe
 
+For a better experience, use the following link to [join to the Slack's workspace](https://join.slack.com/t/scaladaysmadr-swl6470/shared_invite/zt-22s4t5aee-ijZ~U4yTfXTOXoFr4~TDIA)
+
 This workshop will guide you in building a 2-player real-time strategy game entirely using Scala 3. By the end of this workshop, you will gain knowledge about:
 
 - Scala 3
